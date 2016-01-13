@@ -6,14 +6,14 @@ The first step is to create an App ID and the associated SSL certificate on the 
 
 #####1.1. Generating a Certificate Request
 
-To begin, we'll need a certificate signing request file. This will be used to authenticate the creation of the SSL certificate.
+1. To begin, we'll need a certificate signing request file. This will be used to authenticate the creation of the SSL certificate.
 
-Launch the Keychain Access application on your Mac.
+2. Launch the Keychain Access application on your Mac.
 
-Select the menu item Keychain Access > Certificate Assistant > Request a Certificate From a Certificate Authority…
+3. Select the menu item Keychain Access > Certificate Assistant > Request a Certificate From a Certificate Authority…
 
 Enter your email address and name.
 
-Select "Saved to disk" to download the .certSigningRequest file to your desktop.
+4. Select "Saved to disk" to download the .certSigningRequest file to your desktop.
 
 
