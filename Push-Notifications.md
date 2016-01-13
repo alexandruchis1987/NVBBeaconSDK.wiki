@@ -74,7 +74,7 @@ f the Personal Information Exchange (.p12) option is grayed out in the export sh
 
 Note that you've just enabled Push Notification for your app in development mode. Prior to releasing your application on the App Store, you will need to repeat steps 1 through 7 of this section, but select "Production Push SSL Certificate" in step 2 instead, as covered in Section 7.
 
-#####2. Creating the Provisioning Profile
+####2. Creating the Provisioning Profile
 
 2.1. A Provisioning Profile authenticates your device to run the app you are developing. Whether you have created a new App ID or modified an existing one, you will need to regenerate your provisioning profile and install it. If you have trouble using an existing profile, try removing the App ID and setting it back. For this tutorial, we'll create a new one.
 
