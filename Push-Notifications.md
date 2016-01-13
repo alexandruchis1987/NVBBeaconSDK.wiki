@@ -16,5 +16,5 @@ To begin, we'll need a certificate signing request file. This will be used to au
 
 4. Select "Saved to disk" to download the .certSigningRequest file to your desktop.
 
-
+![](https://www.evernote.com/shard/s6/sh/62a8478d-8136-4f3f-8484-5f4939ee6763/c4e75c123c1ca3a999f9e6ef74424874/deep/0/Screenshot%204/23/13%2010:09%20AM.jpg)
 
