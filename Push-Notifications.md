@@ -70,7 +70,7 @@ Now that you've created an App ID (or chosen an existing Explicit App ID), it's 
 
 ![](https://www.evernote.com/shard/s6/sh/77be7fdf-748a-4067-b911-1c8b9ba59ecf/7bb6c6393a137fb22c5d2a5f9d1282df/deep/0/Screenshot%204/23/13%2010:45%20AM.jpg)
 
-f the Personal Information Exchange (.p12) option is grayed out in the export sheet, make sure "My Certificates" is selected in Keychain Access. If that does not help, double check that your certificate appears under the login keychain. You can drag and drop it into login if needed.
+f the Personal Information Exchange (.p12) option is grayed out in the export sheet, make sure "My Certificates" is selected in Keychain Access. If that does not help, double check that your certificate appears under the login keychain. You can drag and drop it into login if needed. **Send the the exported .p12 file to support@invibe.me and wait for our confirmation that is enabled**
 
 Note that you've just enabled Push Notification for your app in development mode. Prior to releasing your application on the App Store, you will need to repeat steps 1 through 7 of this section, but select "Production Push SSL Certificate" in step 2 instead, as covered in Section 7.
 
